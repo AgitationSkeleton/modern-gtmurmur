@@ -1,0 +1,2 @@
+# Tested with Mumble 1.5.939's MumbleServer.ice and the Ice 3.7 Python API.
+zeroc-ice==3.7.11

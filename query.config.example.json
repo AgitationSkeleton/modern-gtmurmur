@@ -1,0 +1,16 @@
+{
+  "bind": "127.0.0.1",
+  "port": 27800,
+  "ice_host": "127.0.0.1",
+  "ice_port": 6502,
+  "ice_read_secret": "REPLACE_WITH_YOUR_READ_SECRET",
+  "slice_path": "MumbleServer.ice",
+  "server_id": 1,
+  "server_name": "My Mumble Server",
+  "public_channel_ids": [0],
+  "show_users": false,
+  "connect_url": "mumble://mumble.example.com:64738/",
+  "connect_port": 64738,
+  "max_users": 100,
+  "refresh_seconds": 5
+}
